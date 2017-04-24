@@ -1,4 +1,10 @@
-These are the libraries used by the Kandy C++ SMS library.
+The **Kandy C++ SMS library** depends on a few third-party libraries.   
+
+**This procedure is to be done only once.**    
+
+&nbsp;
+
+## Install third-party libraries
 
 Type the following commands in a terminal window.
 
