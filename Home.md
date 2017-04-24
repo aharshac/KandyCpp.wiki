@@ -5,8 +5,13 @@ To keep things simple, header files **(*.hpp)** will not be used in this project
 
 &nbsp;
 
-## Note
+## Development tools
 * [**git**](https://en.wikipedia.org/wiki/Git) will be used for version control.
 * [**CMake**](https://en.wikipedia.org/wiki/CMake) will be used for build automation.
 
-## Procedure
+&nbsp;
+
+## Table of contents
+1. [Install third party libraries](https://github.com/aharshac/KandyCpp/wiki/1.-Install-third-party-libraries)
+2. [Initialize and configure project](https://github.com/aharshac/KandyCpp/wiki/2.-Initialize-and-configure-project)
+3. [Write source files, build and run project](https://github.com/aharshac/KandyCpp/wiki/3.-Write-source-files,-build-and-run-project)
