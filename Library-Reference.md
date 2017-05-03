@@ -54,8 +54,8 @@ Sends SMS after checking the validity of the parameters set by the user and the 
 send(string source, string destination, string text)
 
 ARGS:
-  source = Sender's phone number
-  destination = Recipient's phone number
+  source = Sender's phone number in international format, i.e., +12345678
+  destination = Recipient's phone number in international format, i.e., +12345678
   text = Message to be sent
 
 THROWS:
